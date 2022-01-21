@@ -1,8 +1,8 @@
-# Welcome to the KIO-Training Privacy Policy!
+# Welcome to the PokerKing Privacy Policy!
 
 Effective date: Mar 29, 2020
 
-KIO Training ("us", "we", or "our") operates the KIO Training mobile application (hereinafter referred to as the "Service").
+PokerKing ("us", "we", or "our") operates the KIO Training mobile application (hereinafter referred to as the "Service").
 
 This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data.
 
